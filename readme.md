@@ -172,6 +172,7 @@ Contributions to this list are welcome! Contributions welcome! Read the [contrib
 * [Moengage](https://www.moengage.com/) - Customer engagement plaform for apps and websites, handling analytics, app push, SMS, and email.
 * [Dot Digital](https://dotdigital.com) - Email, SMS, Social.
 * [Klaviyo](https://www.klaviyo.com) - Email marketing.
+* [Poptin](https://www.poptin.com/) - Email campaigns and automated follow-ups, with popups and forms for growing subscriber lists.
 * [Emarsys](https://emarsys.com) - Email marketing.
 * [Dash Hudson](https://dashhudson.com) - Social media management platform.
 * [Gorgias](https://www.gorgias.com) - Customer service for online stores.
