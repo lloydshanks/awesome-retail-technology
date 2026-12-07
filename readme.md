@@ -39,6 +39,7 @@ Contributions to this list are welcome! Contributions welcome! Read the [contrib
 
 ### Operations
 * [Brauz](https://brauz.com/) - Reserve In Store, Find in Store,  Click + Collect, Appointment Booking, and Video Commerce solution which can integrate with Shopify.
+* [Seller Tool Shed](https://sellertoolshed.com/) - Free marketplace fee calculators, barcode labels and inventory spreadsheet tools for independent retailers.
 
 ### Optimization
 * [Evolv](https://www.evolv.ai/) - Optimized A/B testing.
