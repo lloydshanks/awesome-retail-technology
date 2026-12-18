@@ -212,6 +212,7 @@ Contributions to this list are welcome! Contributions welcome! Read the [contrib
 * [Metabase](https://www.metabase.com) - Dashboard and analytics tool allowing users to explore their retail data.
 * [Superset](https://superset.apache.org) - Open-source modern data exploration and visualization platform.
 * [Redash](https://redash.io) - Open source dashboard creation tool with integrations to many data storage solutions.
+* [Orkas](https://orkas.ai/use/ecommerce/) - Desktop workspace that reviews Shopify orders, inventory, and returns through the Admin API and turns findings into a prioritized action list.
 
 ## Ancillary Technologies
 ### Providers/Plaftorms
