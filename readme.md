@@ -196,6 +196,7 @@ Contributions to this list are welcome! Contributions welcome! Read the [contrib
 * [Celigo](https://www.celigo.com) - iPaaS, integration platform.
 * [FarApp](https://www.farapp.com/products/) - Integration between Netsuite and many eCommerce/3PL platforms.
 * [Glew](https://www.glew.io) - SaaS integration platform more than 150 pre-built integrations.
+* [QuickSinq](https://quicksinq.com/) - Imports supported PayPal Business sales and fees into Wave, with review before posting and separate fee tracking.
 
 ## Marketplaces
 ### Providers/Platforms
